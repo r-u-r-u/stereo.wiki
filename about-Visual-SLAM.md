@@ -16,6 +16,10 @@
 論文の内容を日本語で解説してるslide  
  - [kanekoさん](https://www.slideshare.net/MasayaKaneko/direct-sparse-odometry)  
  - [takakiさん](https://www.slideshare.net/KenTakaki/slam-direct-sparse-odometry)  
+
+[dso_rosを試している例1](https://tenteroring.luna.ddns.vc/tenteroring/2018/06/1781)  
+dsoのビルド,dso_rosのcatkin_makeはjetson_nano上で成功した.  
+
 ### ステレオ
  - [stereo DSO](https://vision.in.tum.de/research/vslam/stereo-dso)  
  - [pdf](https://arxiv.org/pdf/1708.07878.pdf)  
