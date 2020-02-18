@@ -1,11 +1,15 @@
-# stereo matchingの手法置き場
-
 ## 相関法
 ### _Block Matching_
 Included:OpenCV, OpenCV with CUDA  
 
+
 ### _Semi-Global Block Matching_
 Included:OpenCV  
+OpenCVではSADを用いて相関を計算している  
+
+下記サイトは相関の計算方法がOpencVとは違うが,実装手法は参考になった.  
+画像のセンサス変換+ハミング距離で相関を計算してる  
+参考:[Daily Tech Blog - Semi Global Matchingと動的計画法](http://daily-tech.hatenablog.com/entry/2018/10/20/125423)  
 
 ### 相関の計算について
 [参考書庫-画像の相関](http://www.sanko-shoko.net/note.php?id=f7j3)のサイトに相関値の計算方法についてまとめられてる  
