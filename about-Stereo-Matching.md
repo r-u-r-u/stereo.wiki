@@ -7,6 +7,8 @@ Included:OpenCV, OpenCV with CUDA
 ### _Semi-Global Block Matching_
 Included:OpenCV  
 
+### 相関の計算について
+[参考書庫-画像の相関](http://www.sanko-shoko.net/note.php?id=f7j3)のサイトに相関値の計算方法についてまとめられてる  
 ## 確率伝搬法
 ### _Belief Propagation_
 Included:OpenCV with CUDA  
